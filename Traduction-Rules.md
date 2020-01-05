@@ -26,17 +26,14 @@ Boost => Boost
 Base => Socle  
 Intervening model => Figurine intermédiare   
 LOS => LDV  
-
 Token => Jeton  
 Damage => Dégât  
-
 Damage Roll => Jet de dégât  
 Attack Roll => Jet d'attaque  
 Destroy => Détruire  
 Box => ?  
 Disable => Désactiver  
 Remove from play => Retirer du jeu  
-
 Activation => Activation  
 Turn => Tour  
 Round => Round  
@@ -48,7 +45,6 @@ Slam => Slam ?
 Trample => Piétinement  
 Power Attack => Attaque puissante  
 Full advance => Mouvement complet  
-
 Free strike => Attaque d'opportunité  
 Transfer => Transférer  
 Control range => Zone de contrôle  
